@@ -1,0 +1,37 @@
+---
+title: "Clau Coutiño"
+image: "mE.jpg"
+links:
+#  - label: '`r fontawesome::fa(name = "linkedin", fill = "steelblue")` LinkedIn'
+#    url: "https://www.linkedin.com/in/evelia-lorena-coss-navarrete-562226229/"
+  - label: '`r fontawesome::fa(name = "twitter", fill = "purple")` Twitter'
+    url: "https://twitter.com/Clau Coutiño/"
+  - label: '`r fontawesome::fa(name = "github", fill = "purple")` Github'
+    url: "https://github.com/Clau-CV/"
+#  - label: '`r fontawesome::fa(name = "researchgate", fill = "steelblue")` ResearchGate'
+#    url: https://www.researchgate.net/profile/Evelia-Coss-Navarrete  
+  - label: '`r fontawesome::fa(name = "envelope", fill = "purple")` Mail'
+    url: "mailto:ccoutinov09@gmail.com"
+#  - label: '`r fontawesome::fa(name = "user", fill = "purple")` CV'
+#    url: "https://Clau-CV.github.io/CV/cv_ECoss.html"
+output:
+  postcards::jolla
+---
+
+```{r load_packages, message=FALSE, warning=FALSE, include=FALSE} 
+library(fontawesome)
+```
+
+#### **Bio** 
+
+Psychiatry and personalized medicine are my main areas of interest.
+
+#### **Education**
+
+**Neuroscientist** | UNAM | 2026
+
+
+#### **Experience**
+
+I had the opportunity to complete a research stay at the *Laboratory of Neuropsychiatry and Translational Neurotoxicology* at the INB, and the experience was very rewarding. I was involved in research projects on addiction using rodents, depression in humans, and neuromodulation tecniques in clinical settings.
+
